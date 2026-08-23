@@ -1,4 +1,4 @@
-day 1 - 17/08/26
+17/08/26
 (already estudied the basics a couple time ago, so it's not the start)
 
 - Estudied: functions(+arrow func.) and timers(Ex. setTimeOut() or setInterval());
